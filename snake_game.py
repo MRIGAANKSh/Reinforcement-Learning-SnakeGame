@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import pygame
 import numpy as np
 import random
